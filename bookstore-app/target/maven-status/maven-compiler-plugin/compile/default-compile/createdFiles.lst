@@ -1,0 +1,10 @@
+com\bookstore\exception\GlobalExceptionHandler.class
+com\bookstore\entity\Book.class
+com\bookstore\service\BookService.class
+com\bookstore\entity\Author.class
+com\bookstore\BookstoreApplication.class
+com\bookstore\controller\BookstoreController.class
+com\bookstore\dto\BookAuthorDTO.class
+com\bookstore\service\AuthorService.class
+com\bookstore\repository\BookRepository.class
+com\bookstore\repository\AuthorRepository.class
